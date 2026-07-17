@@ -1,0 +1,35 @@
+# Environment and local config
+.env
+*.env
+knowledge/.env
+.venv/
+venv/
+
+# IDE
+.idea/
+.vscode/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Runtime and generated data
+knowledge/temp_data/
+knowledge/processor/import_process/import_temp_dir/
+*.log
+1.3.3
+
+# Model/checkpoint artifacts
+*.pt
+*.pth
+*.onnx
+*.safetensors
+*.pkl
+
+# OS files
+.DS_Store
+Thumbs.db
